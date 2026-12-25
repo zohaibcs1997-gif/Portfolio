@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zohaib Javed | Computer Science Tutor</title>
+  <meta name="description" content="One-to-one and batch Computer Science classes for IGCSE 0478, O Level 2210, Edexcel 4CP0, Matric and HSSC. Online classes.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home">Zohaib Javed</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#courses">Courses</a>
+      <a href="#formats">Class types</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a class="nav-cta" href="#enroll">Enroll now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Computer Science that makes sense before exam day.</h1>
+        <p class="lead">I'm Zohaib, a Computer Science teacher. I teach IGCSE, O Level, Edexcel, Matric and HSSC students, one-to-one or in small batches.</p>
+        <div class="actions">
+          <a class="btn btn-mark" href="#enroll">Enroll in a course</a>
+          <a class="btn btn-wa" data-wa="Hello Sir Zohaib, I would like to ask about your Computer Science classes." href="https://wa.me/923315311398">Chat on WhatsApp</a>
+        </div>
+        <p class="note">Online classes. Teaching since 2020.</p>
+      </div>
+      <figure class="portrait">
+        <img src="assets/zohaib.webp" alt="Zohaib Javed" width="800" height="800">
+        <figcaption><strong>Zohaib Javed</strong><span>BS Computer Science, COMSATS</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="trace" aria-labelledby="trace-title">
+    <div class="wrap trace-grid">
+      <div>
+        <h2 id="trace-title">Try a one-minute lesson</h2>
+        <p>Trace tables are easier when you fill them one line at a time. Press the button and watch each value change.</p>
+        <ol class="code" id="code">
+          <li>Total ← 0</li>
+          <li>FOR Count ← 1 TO 4</li>
+          <li>&nbsp;&nbsp;&nbsp;Total ← Total + Count</li>
+          <li>NEXT Count</li>
+          <li>OUTPUT Total</li>
+        </ol>
+      </div>
+      <div class="sheet">
+        <table>
+          <thead><tr><th>Count</th><th>Total</th><th>OUTPUT</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <p id="explain" aria-live="polite">Nothing has run yet.</p>
+        <button class="btn btn-blue" id="step">Run next line</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="wrap">
+      <h2>Courses</h2>
+      <p class="intro">Every course is available one-to-one or in a batch.</p>
+      <ul class="courses">
+        <li>
+          <span class="code-no">4CP0</span>
+          <div>
+            <h3>Pearson Edexcel International GCSE Computer Science</h3>
+            <p><b>Paper 1, Principles of CS:</b> problem solving, data, computers and networks.<br>
+               <b>Paper 2, Computational Thinking:</b> on-screen programming and debugging.</p>
+          </div>
+          <a class="btn btn-line" href="#enroll" data-course="Edexcel IGCSE (4CP0)">Enroll</a>
+        </li>
+        <li>
+          <span class="code-no">0478</span>
+          <div>
+            <h3>Cambridge IGCSE Computer Science</h3>
+            <p><b>Paper 1, Computer Systems:</b> data, hardware, software and the internet.<br>
+               <b>Paper 2, Algorithms and Programming:</b> algorithms, coding and logic.</p>
+          </div>
+          <a class="btn btn-line" href="#enroll" data-course="Cambridge IGCSE (0478)">Enroll</a>
+        </li>
+        <li>
+          <span class="code-no">2210</span>
+          <div>
+            <h3>Cambridge O Level Computer Science</h3>
+            <p><b>Paper 1, Computer Systems:</b> theory through past-paper practice.<br>
+               <b>Paper 2, Algorithms and Programming:</b> pseudocode and trace tables.</p>
+          </div>
+          <a class="btn btn-line" href="#enroll" data-course="Cambridge O Level (2210)">Enroll</a>
+        </li>
+        <li>
+          <span class="code-no">SSC</span>
+          <div>
+            <h3>Matric Computer Science</h3>
+            <p>Lessons built around the student learning outcomes (SLOs) of the syllabus.</p>
+          </div>
+          <a class="btn btn-line" href="#enroll" data-course="Matric (SSC)">Enroll</a>
+        </li>
+        <li>
+          <span class="code-no">HSSC</span>
+          <div>
+            <h3>Intermediate Computer Science</h3>
+            <p>Strong concepts for HSSC students, in theory and programming.</p>
+          </div>
+          <a class="btn btn-line" href="#enroll" data-course="HSSC (Intermediate)">Enroll</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="formats" class="tint">
+    <div class="wrap">
+      <h2>Choose how you learn</h2>
+      <div class="formats">
+        <article>
+          <h3>One-to-one</h3>
+          <p>Just you and the teacher.</p>
+          <ul>
+            <li>Lessons follow your pace</li>
+            <li>Extra time on your weak topics</li>
+            <li>Targeted help before Paper 1 and Paper 2</li>
+          </ul>
+          <a class="btn btn-blue" href="#enroll" data-format="One-to-one">Choose one-to-one</a>
+        </article>
+        <article>
+          <h3>Batch class</h3>
+          <p>Learn with other students on the same course.</p>
+          <ul>
+            <li>A shared plan that covers the syllabus</li>
+            <li>Questions and discussion with classmates</li>
+            <li>Past-paper practice together</li>
+          </ul>
+          <a class="btn btn-blue" href="#enroll" data-format="Batch">Choose batch class</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2>About me</h2>
+        <p>I focus on making theory and programming clear and exam-ready. I have taught both in the classroom and online.</p>
+        <ul class="chips">
+          <li>Lesson planning</li><li>Exam preparation</li><li>Online teaching</li><li>Student intervention</li>
+          <li>Programming and algorithms</li><li>Python and Google Colab</li><li>Machine learning</li><li>Computer networks</li>
+        </ul>
+      </div>
+      <dl>
+        <div><dt>2022 to now</dt><dd><strong>Computer Science Teacher</strong>, Inspiron Academy, D-17</dd></div>
+        <div><dt>2020 to now</dt><dd><strong>Private Online Computer Science Tutor</strong></dd></div>
+        <div><dt>2021 to 2022</dt><dd><strong>Research Assistant (remote)</strong>, COMSATS University Islamabad, Wah Campus</dd></div>
+        <div><dt>2020 to 2022</dt><dd><strong>MS Project Management</strong>, COMSATS, merit-based full scholarship</dd></div>
+        <div><dt>2016 to 2020</dt><dd><strong>BS Computer Science</strong>, COMSATS</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="projects" class="tint">
+    <div class="wrap">
+      <h2>Projects and research</h2>
+      <div class="projects">
+        <article><h3>Movie recommendation with VQ-VAE</h3><p>A collaborative filtering model built in PyTorch and tested on the MovieLens and Film Trust datasets.</p></article>
+        <article><h3>IoT environmental monitoring</h3><p>A Smart City system processing 4 years of climate data, with dashboards and a 7-day forecast.</p></article>
+        <article><h3>Fire-fighting robot</h3><p>An Arduino robot that detects fire with flame and ultrasonic sensors, monitored remotely.</p></article>
+        <article><h3>Machine learning tutorial</h3><p>A full worked pipeline on the Titanic dataset, from exploring data to evaluating the model.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="enroll" class="enroll">
+    <div class="wrap enroll-grid">
+      <div>
+        <h2>Enroll or ask a question</h2>
+        <p>Fill in the form. WhatsApp opens with your details written out, and you press send.</p>
+        <p class="contact">WhatsApp: <a href="https://wa.me/923315311398">+92 331 5311398</a><br>
+          Email: <a href="mailto:zohaibcs1997@gmail.com">zohaibcs1997@gmail.com</a></p>
+      </div>
+      <form id="form">
+        <label>Student name<input name="name" required autocomplete="name"></label>
+        <label>Course
+          <select name="course" required>
+            <option value="">Select a course</option>
+            <option>Edexcel IGCSE (4CP0)</option>
+            <option>Cambridge IGCSE (0478)</option>
+            <option>Cambridge O Level (2210)</option>
+            <option>Matric (SSC)</option>
+            <option>HSSC (Intermediate)</option>
+          </select>
+        </label>
+        <fieldset>
+          <legend>Class type</legend>
+          <label class="radio"><input type="radio" name="format" value="One-to-one" checked> One-to-one</label>
+          <label class="radio"><input type="radio" name="format" value="Batch"> Batch</label>
+        </fieldset>
+        <label>Preferred time (optional)<input name="time" placeholder="Weekdays after 5 pm"></label>
+        <label>Message (optional)<textarea name="message" rows="3"></textarea></label>
+        <button class="btn btn-wa" type="submit">Send on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="year">2026</span> Zohaib Javed, Computer Science Teacher</div></footer>
+
+<a class="float-wa" data-wa="Hello Sir Zohaib, I would like to ask about your classes." href="https://wa.me/923315311398">WhatsApp</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
